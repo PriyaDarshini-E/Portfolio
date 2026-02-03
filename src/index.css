@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+:root {
+  /* Default Dark Theme - Deep Space / Slate / Teal / Indigo */
+  --bg-primary: #020617;
+  /* Slate 950 */
+  --bg-secondary: #0f172a;
+  /* Slate 900 */
+  --text-primary: #f8fafc;
+  /* Slate 50 */
+  --text-secondary: #cbd5e1;
+  /* Slate 300 */
+  --accent-primary: #2dd4bf;
+  /* Teal 400 */
+  --accent-secondary: #6366f1;
+  /* Indigo 500 */
+  --card-bg: rgba(15, 23, 42, 0.6);
+  --border-color: #1e293b;
+}
+
+:root[data-theme="light"] {
+  /* Light Theme - Clean / White / Teal / Indigo */
+  --bg-primary: #f8fafc;
+  /* Slate 50 */
+  --bg-secondary: #ffffff;
+  /* White */
+  --text-primary: #0f172a;
+  /* Slate 900 */
+  --text-secondary: #475569;
+  /* Slate 600 */
+  --accent-primary: #0d9488;
+  /* Teal 600 */
+  --accent-secondary: #4f46e5;
+  /* Indigo 600 */
+  --card-bg: rgba(255, 255, 255, 0.8);
+  --border-color: #cbd5e1;
+}
+
+:root[data-theme="colorful"] {
+  /* Colorful Theme - High Saturation / Candy / Neon */
+  --bg-primary: #1a1a2e;
+  /* Navy Black */
+  --bg-secondary: #16213e;
+  /* Deep Blue */
+  --text-primary: #e94560;
+  /* Neon Red/Pink */
+  --text-secondary: #0f3460;
+  /* Muted Navy */
+  --accent-primary: #e94560;
+  /* Neon Red/Pink */
+  --accent-secondary: #fcdab7;
+  /* Soft Orange */
+  /* Let's try a different combo - Cyber Pop */
+  --bg-primary: #2a0a2e;
+  /* Dark Magenta */
+  --bg-secondary: #450e4b;
+  /* Purple */
+  --text-primary: #ffffff;
+  /* White */
+  --text-secondary: #f0abfc;
+  /* Light Fuchsia */
+  --accent-primary: #00ffcc;
+  /* Neon Mint */
+  --accent-secondary: #ff0099;
+  /* Neon Pink */
+  --card-bg: rgba(69, 14, 75, 0.7);
+  --border-color: #ff0099;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+::selection {
+  background-color: var(--accent-primary);
+  color: var(--bg-primary);
+}
